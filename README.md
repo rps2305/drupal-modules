@@ -102,6 +102,14 @@ My favourite Drupal modules
       <td>^10.3 || ^11</td>
     </tr>
     <tr>
+      <td>better_exposed_filters</td>
+      <td>8.0.2</td>
+      <td>Adds checkboxes, radio buttons, sliders and other widgets to exposed Views filters</td>
+      <td><a href="https://www.drupal.org/project/better_exposed_filters">https://www.drupal.org/project/better_exposed_filters</a></td>
+      <td><code>composer require 'drupal/better_exposed_filters:^8.0'</code></td>
+      <td>^11.4 || ^12</td>
+    </tr>
+    <tr>
       <td>bg_image_formatter</td>
       <td>8.x-1.18</td>
       <td>Provides an image formatter that allows you to set an image in background of a tag</td>
@@ -284,6 +292,14 @@ My favourite Drupal modules
       <td><a href="https://www.drupal.org/project/editor_advanced_link">https://www.drupal.org/project/editor_advanced_link</a></td>
       <td><code>composer require 'drupal/editor_advanced_link:^2.3'</code></td>
       <td>^10.5 || ^11.2</td>
+    </tr>
+    <tr>
+      <td>editoria11y</td>
+      <td>3.0.17</td>
+      <td>Accessibility checker that shows content editors problems as they work</td>
+      <td><a href="https://www.drupal.org/project/editoria11y">https://www.drupal.org/project/editoria11y</a></td>
+      <td><code>composer require 'drupal/editoria11y:^3.0'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>entity_browser</td>
@@ -670,6 +686,14 @@ My favourite Drupal modules
       <td>^10 || ^11</td>
     </tr>
     <tr>
+      <td>module_filter</td>
+      <td>6.0.1</td>
+      <td>Adds filtering to the module administration page</td>
+      <td><a href="https://www.drupal.org/project/module_filter">https://www.drupal.org/project/module_filter</a></td>
+      <td><code>composer require 'drupal/module_filter:^6.0'</code></td>
+      <td>^11.4 || ^12</td>
+    </tr>
+    <tr>
       <td>monitoring</td>
       <td>8.x-1.24</td>
       <td>Vendor independent framework for deeply monitoring Drupal and all its projects</td>
@@ -838,6 +862,14 @@ My favourite Drupal modules
       <td>^10.3 || ^11</td>
     </tr>
     <tr>
+      <td>search_api</td>
+      <td>8.x-1.44</td>
+      <td>Framework for building searches on any entity type with configurable search backends</td>
+      <td><a href="https://www.drupal.org/project/search_api">https://www.drupal.org/project/search_api</a></td>
+      <td><code>composer require 'drupal/search_api:^1.44'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
+    </tr>
+    <tr>
       <td>seckit</td>
       <td>2.0.3</td>
       <td>Provides Drupal with various security-hardening options to mitigate web application vulnerabilities</td>
@@ -868,6 +900,14 @@ My favourite Drupal modules
       <td><a href="https://www.drupal.org/project/seo_checklist">https://www.drupal.org/project/seo_checklist</a></td>
       <td><code>composer require 'drupal/seo_checklist:^5.2'</code></td>
       <td>^8.8 || ^9 || ^10 || ^11</td>
+    </tr>
+    <tr>
+      <td>shield</td>
+      <td>8.x-1.11</td>
+      <td>Password-protects a site, such as staging, with HTTP authentication</td>
+      <td><a href="https://www.drupal.org/project/shield">https://www.drupal.org/project/shield</a></td>
+      <td><code>composer require 'drupal/shield:^1.11'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>simple_gmap</td>
@@ -942,6 +982,14 @@ My favourite Drupal modules
       <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
+      <td>stage_file_proxy</td>
+      <td>4.0.2</td>
+      <td>Fetches files from the production site on demand in development environments</td>
+      <td><a href="https://www.drupal.org/project/stage_file_proxy">https://www.drupal.org/project/stage_file_proxy</a></td>
+      <td><code>composer require 'drupal/stage_file_proxy:^4.0'</code></td>
+      <td>^11.3 || ^12.0</td>
+    </tr>
+    <tr>
       <td>styleguide</td>
       <td>2.3.0</td>
       <td>Provides a visual testing page for Drupal themes to compare display of common elements</td>
@@ -988,6 +1036,14 @@ My favourite Drupal modules
       <td><a href="https://www.drupal.org/project/token_filter">https://www.drupal.org/project/token_filter</a></td>
       <td><code>composer require 'drupal/token_filter:^2.3'</code></td>
       <td>^11.3 || ^12</td>
+    </tr>
+    <tr>
+      <td>trash</td>
+      <td>3.1.5</td>
+      <td>Lets deleted content be restored from a trash bin</td>
+      <td><a href="https://www.drupal.org/project/trash">https://www.drupal.org/project/trash</a></td>
+      <td><code>composer require 'drupal/trash:^3.1'</code></td>
+      <td>^11.3.3 | ^12</td>
     </tr>
     <tr>
       <td>twitter_block</td>
