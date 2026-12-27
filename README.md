@@ -398,6 +398,22 @@ My favourite Drupal modules
       <td>^10 || ^11</td>
     </tr>
     <tr>
+      <td>geocoder</td>
+      <td>12.0.1</td>
+      <td>Turns addresses into map coordinates and coordinates back into addresses</td>
+      <td><a href="https://www.drupal.org/project/geocoder">https://www.drupal.org/project/geocoder</a></td>
+      <td><code>composer require 'drupal/geocoder:^12.0'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
+    </tr>
+    <tr>
+      <td>geofield</td>
+      <td>10.3.7</td>
+      <td>Provides a field type for storing geographic data such as points, lines and polygons</td>
+      <td><a href="https://www.drupal.org/project/geofield">https://www.drupal.org/project/geofield</a></td>
+      <td><code>composer require 'drupal/geofield:^10.3'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
+    </tr>
+    <tr>
       <td>geolocation</td>
       <td>4.1.1</td>
       <td>Provides a field type to store geographical locations as latitude/longitude with display integration</td>
