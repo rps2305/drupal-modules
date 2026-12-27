@@ -3,10 +3,10 @@
 Update README.md module table using Drupal.org release history.
 
 Outputs:
-- Latest release (prefers Drupal 9/10/11 compatible releases)
+- Latest release (supported branch, then stable, then Drupal 12 capable)
 - Composer install constraint (major/minor, with @alpha/@beta/@RC if needed)
 - Works with Drupal (from latest release used for display)
-- Note listing modules without Drupal 11-compatible releases
+- Notes listing modules without Drupal 11 or 12 compatible releases
 """
 
 from __future__ import annotations
@@ -58,30 +58,70 @@ def major_minor(version: str) -> str:
 
 def core_compat_supports_major(core_compat: str, major: int) -> bool:
     """Return whether a Drupal core compatibility string allows a major version."""
-    if not core_compat:
-        return False
-
-    for raw_part in re.split(r"\s*\|\|\s*", core_compat):
-        part = raw_part.strip()
-        if not part:
-            continue
-
-        if re.search(rf"(?<!\d){major}(?:\.\d+)?(?!\d)", part):
-            return True
-
-        lower_bound = re.search(r">=\s*(\d+)(?:\.(\d+))?", part)
-        upper_bound = re.search(r"<\s*(\d+)(?:\.(\d+))?", part)
-        if lower_bound:
-            lower_major = int(lower_bound.group(1))
-            upper_major = int(upper_bound.group(1)) if upper_bound else None
-            if lower_major <= major and (upper_major is None or major < upper_major):
+    for part in re.split(r"\s*\|\|?\s*", core_compat.strip()):
+        bounds = re.findall(r"(>=|<=|>|<)\s*(\d+)((?:\.\d+)*)", part)
+        if bounds:
+            allowed = True
+            for operator, number, rest in bounds:
+                bound = int(number)
+                if operator.startswith(">"):
+                    allowed = allowed and major >= bound
+                elif operator == "<" and not rest.strip(".0"):
+                    allowed = allowed and major < bound
+                else:
+                    allowed = allowed and major <= bound
+            if allowed:
+                return True
+        else:
+            match = re.match(r"[\^~=v]*\s*(\d+)", part)
+            if match and int(match.group(1)) == major:
                 return True
 
     return False
 
 
 def is_modern_core_compat(core_compat: str) -> bool:
-    return any(core_compat_supports_major(core_compat, major) for major in (9, 10, 11))
+    return any(
+        core_compat_supports_major(core_compat, major) for major in (9, 10, 11, 12)
+    )
+
+
+def is_prerelease(version: str) -> bool:
+    return bool(re.search(r"-(alpha|beta|rc)\d*$", version, re.I))
+
+
+def version_key(version: str) -> tuple[int, ...]:
+    """Sort key for release numbers, including pre-releases and 8.x- versions."""
+    base = re.sub(r"^\d+\.x-", "", version)
+    number, _, qualifier = base.partition("-")
+    stages = {"alpha": 0, "beta": 1, "rc": 2}
+    match = re.match(r"(alpha|beta|rc)(\d*)", qualifier.lower())
+    stage = (stages[match.group(1)], int(match.group(2) or 0)) if match else (3, 0)
+    parts = [int(p) for p in re.findall(r"\d+", number)]
+    return tuple((parts + [0, 0, 0])[:3]) + stage
+
+
+def choose_release(releases: list[dict], supported: list[str]) -> dict | None:
+    """Pick a supported, stable, Drupal 12 capable release, in that order."""
+
+    def works_with(release: dict, major: int) -> bool:
+        return core_compat_supports_major(release["core_compat"], major)
+
+    candidates = (
+        [r for r in releases if works_with(r, 11) or works_with(r, 12)]
+        or [r for r in releases if is_modern_core_compat(r["core_compat"])]
+        or releases
+    )
+    return max(
+        candidates,
+        key=lambda r: (
+            r["version"].startswith(tuple(supported)),
+            not is_prerelease(r["version"]),
+            works_with(r, 12),
+            version_key(r["version"]),
+        ),
+        default=None,
+    )
 
 
 def composer_constraint(version: str) -> str:
@@ -181,7 +221,18 @@ def build_table(rows: list[dict[str, str]]) -> str:
     return header_html + "\n".join(body_lines) + "\n" + footer
 
 
-def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[list[str], list[str]]:
+def set_note(text: str, major: int, names: list[str]) -> str:
+    """Add, replace or remove the "no compatible release" note for a major."""
+    prefix = f"Note: No Drupal {major}-compatible release found"
+    note_re = re.compile(rf"^{re.escape(prefix)}.*$\n*", re.M)
+    text = note_re.sub("", text)
+    if not names:
+        return text
+    note = f"{prefix} for {', '.join(sorted(names))}."
+    return text.replace("\n---\n", f"\n{note}\n\n---\n", 1)
+
+
+def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[list[str], list[str], list[str]]:
     text = readme_path.read_text()
     match = TABLE_RE.search(text)
     if not match:
@@ -192,6 +243,8 @@ def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[
 
     updated = []
     no_d11 = []
+    no_d12 = []
+    pre_d12 = []
     failed = []
     for entry in parsed:
         name = entry["name"]
@@ -201,6 +254,8 @@ def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[
             failed.append(f"{name}: {err}")
             if not core_compat_supports_major(entry["works"], 11):
                 no_d11.append(name)
+            if not core_compat_supports_major(entry["works"], 12):
+                no_d12.append(name)
             updated.append(entry)
             time.sleep(sleep_s)
             continue
@@ -225,18 +280,15 @@ def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[
                     }
                 )
 
-        releases.sort(key=lambda r: r["date"], reverse=True)
-
-        modern = [r for r in releases if is_modern_core_compat(r["core_compat"])]
-        modern.sort(key=lambda r: r["date"], reverse=True)
-
-        latest = modern[0] if modern else (releases[0] if releases else None)
+        supported = (root.findtext("supported_branches") or "").split(",")
+        chosen = choose_release(releases, [b for b in supported if b])
 
         d11_releases = [
             r for r in releases if core_compat_supports_major(r["core_compat"], 11)
         ]
-        d11_releases.sort(key=lambda r: r["date"], reverse=True)
-        chosen = d11_releases[0] if d11_releases else latest
+        d12_releases = [
+            r for r in releases if core_compat_supports_major(r["core_compat"], 12)
+        ]
 
         latest_release = chosen["version"] if chosen else entry["latest"]
         works = chosen["core_compat"] if chosen and chosen["core_compat"] else entry["works"]
@@ -249,6 +301,11 @@ def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[
 
         if not d11_releases:
             no_d11.append(name)
+        if not d12_releases:
+            no_d12.append(name)
+        elif not core_compat_supports_major(works, 12):
+            newest = max(d12_releases, key=lambda r: version_key(r["version"]))
+            pre_d12.append(f"{name} ({newest['version']})")
 
         updated.append(
             {
@@ -264,25 +321,17 @@ def update_readme(readme_path: Path, sleep_s: float, retries: int = 3) -> tuple[
     new_table = build_table(updated)
     text = text[: match.start()] + new_table + text[match.end() :]
 
-    note = ""
-    if no_d11:
-        note = (
-            "Note: No Drupal 11-compatible release found for "
-            + ", ".join(sorted(no_d11))
-            + "."
-        )
+    text = set_note(text, 11, no_d11)
+    text = set_note(text, 12, no_d12)
 
-    note_re = re.compile(r"^Note: No Drupal 11-compatible release found.*$", re.M)
-    if note:
-        if note_re.search(text):
-            text = note_re.sub(note, text)
-        else:
-            text = text.replace("\n---\n", f"\n{note}\n\n---\n", 1)
-    else:
-        text = note_re.sub("", text)
+    prefix = "Note: Drupal 12 support is only in a release not listed above for"
+    text = re.sub(rf"^{prefix}.*$\n*", "", text, flags=re.M)
+    if pre_d12:
+        note = f"{prefix} {', '.join(sorted(pre_d12))}."
+        text = text.replace("\n---\n", f"\n{note}\n\n---\n", 1)
 
     readme_path.write_text(text)
-    return no_d11, failed
+    return no_d11, no_d12, failed
 
 
 def main() -> int:
@@ -291,10 +340,13 @@ def main() -> int:
     parser.add_argument("--retries", type=int, default=3, help="Retries per project fetch.")
     args = parser.parse_args()
 
-    no_d11, failed = update_readme(README_PATH, args.sleep, retries=args.retries)
+    no_d11, no_d12, failed = update_readme(README_PATH, args.sleep, retries=args.retries)
     if no_d11:
         print("No Drupal 11-compatible release found for:")
         print(", ".join(sorted(no_d11)))
+    if no_d12:
+        print("No Drupal 12-compatible release found for:")
+        print(", ".join(sorted(no_d12)))
     if failed:
         print("Release-history fetches failed; kept existing README data for:")
         print("\n".join(failed))

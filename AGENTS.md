@@ -19,7 +19,7 @@ There is no build system or automated test suite in this repository. Updates are
 No automated tests are configured. Manually spot-check a few entries after edits:
 - Confirm descriptions are short and from the project summary.
 - Confirm composer commands and version constraints match the module’s Drupal.org page.
-- Update the Drupal 11 compatibility note below the table when modules lack ^11 support.
+- Update the Drupal 11 and 12 compatibility notes below the table when modules lack ^11 or ^12 support.
 
 ## Commit & Pull Request Guidelines
 Commit messages in this repo are short, imperative updates (e.g., "Update Drupal compatibility info"). Keep commits focused on content changes. For pull requests, include:
@@ -34,6 +34,6 @@ Do not add secrets or environment-specific configuration. This repo is documenta
 - Get all modules listed in the README files.
 - For each module, fetch the latest release version from Drupal.org and store it in the `latest release` column in `README.md`.
 - Ensure the new column is properly formatted and aligned with existing data.
-- Use the Drupal.org install snippet format for the composer command (major/minor constraint). Prefer a Drupal 11-compatible release when available.
+- Use the Drupal.org install snippet format for the composer command (major/minor constraint). Prefer a supported, stable release, and among those a Drupal 12-compatible one, then Drupal 11.
 - Fetch the Works with Drupal version and keep it current.
 - Ensure all data is accurate and up-to-date.

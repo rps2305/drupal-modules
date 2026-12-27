@@ -15,7 +15,7 @@ My favourite Drupal modules
   <tbody>
     <tr>
       <td>address</td>
-      <td>2.0.4</td>
+      <td>2.0.6</td>
       <td>Provides functionality for storing, validating and displaying international postal addresses</td>
       <td><a href="https://www.drupal.org/project/address">https://www.drupal.org/project/address</a></td>
       <td><code>composer require 'drupal/address:^2.0'</code></td>
@@ -31,16 +31,16 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>admin_toolbar</td>
-      <td>3.6.3</td>
+      <td>3.8.0</td>
       <td>Improves the default administration toolbar menu by turning it into a drop-down for fast access to all administration pages</td>
       <td><a href="https://www.drupal.org/project/admin_toolbar">https://www.drupal.org/project/admin_toolbar</a></td>
-      <td><code>composer require 'drupal/admin_toolbar:^3.6'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/admin_toolbar:^3.8'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>advagg</td>
       <td>6.0.0-alpha1</td>
-      <td>Aggregates CSS and JS files for improved page load performance with advanced aggregation options</td>
+      <td>Advanced CSS/JS aggregation; obsolete with Drupal core 10.1 and later</td>
       <td><a href="https://www.drupal.org/project/advagg">https://www.drupal.org/project/advagg</a></td>
       <td><code>composer require 'drupal/advagg:^6.0@alpha'</code></td>
       <td>^9.3 || ^10</td>
@@ -63,7 +63,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>antibot</td>
-      <td>2.0.4</td>
+      <td>2.0.5</td>
       <td>Prevents spam submissions on forms by checking if JavaScript is enabled and human-like activity occurs</td>
       <td><a href="https://www.drupal.org/project/antibot">https://www.drupal.org/project/antibot</a></td>
       <td><code>composer require 'drupal/antibot:^2.0'</code></td>
@@ -71,11 +71,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>asset_injector</td>
-      <td>8.x-2.21</td>
+      <td>8.x-2.25</td>
       <td>Provides administrators with a quick and easy way of injecting CSS and JavaScript into pages</td>
       <td><a href="https://www.drupal.org/project/asset_injector">https://www.drupal.org/project/asset_injector</a></td>
-      <td><code>composer require 'drupal/asset_injector:^2.21'</code></td>
-      <td>^10.3 || ^11</td>
+      <td><code>composer require 'drupal/asset_injector:^2.25'</code></td>
+      <td>^11.4 || ^12</td>
     </tr>
     <tr>
       <td>auto_entitylabel</td>
@@ -87,19 +87,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>automatic_updates</td>
-      <td>4.0.0</td>
+      <td>4.1.0</td>
       <td>Provides Automatic Update of Drupal core and a form to update contrib projects</td>
       <td><a href="https://www.drupal.org/project/automatic_updates">https://www.drupal.org/project/automatic_updates</a></td>
-      <td><code>composer require 'drupal/automatic_updates:^4.0'</code></td>
+      <td><code>composer require 'drupal/automatic_updates:^4.1'</code></td>
       <td>^11.2</td>
     </tr>
     <tr>
       <td>backup_migrate</td>
-      <td>5.1.1</td>
+      <td>5.1.6</td>
       <td>Provides an easy-to-use UI for backing up and restoring Drupal databases and files with compression and schedules</td>
       <td><a href="https://www.drupal.org/project/backup_migrate">https://www.drupal.org/project/backup_migrate</a></td>
       <td><code>composer require 'drupal/backup_migrate:^5.1'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td>^10.3 || ^11</td>
     </tr>
     <tr>
       <td>bg_image_formatter</td>
@@ -111,27 +111,27 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>block_class</td>
-      <td>4.0.2</td>
+      <td>3.1.0</td>
       <td>Provides a field to add CSS classes to a block from the user interface</td>
       <td><a href="https://www.drupal.org/project/block_class">https://www.drupal.org/project/block_class</a></td>
-      <td><code>composer require 'drupal/block_class:^4.0'</code></td>
-      <td>^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/block_class:^3.1'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>block_styles</td>
       <td>2.0.5</td>
-      <td>Allows site builders to select from a list of styles to apply to layout builder blocks and sections</td>
+      <td>Uses the Styles API to set different styles for block wrappers</td>
       <td><a href="https://www.drupal.org/project/block_styles">https://www.drupal.org/project/block_styles</a></td>
       <td><code>composer require 'drupal/block_styles:^2.0'</code></td>
       <td>^8.8 || ^9 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>bookable_calendar</td>
-      <td>2.2.13</td>
+      <td>3.1.0</td>
       <td>A very easy to use Bookable Calendar module for scheduling and reservations</td>
       <td><a href="https://www.drupal.org/project/bookable_calendar">https://www.drupal.org/project/bookable_calendar</a></td>
-      <td><code>composer require 'drupal/bookable_calendar:^2.2'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/bookable_calendar:^3.1'</code></td>
+      <td>^11 || ^12</td>
     </tr>
     <tr>
       <td>bootstrap_basic_image_gallery</td>
@@ -167,7 +167,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>ckeditor_iframe</td>
-      <td>3.1.1</td>
+      <td>3.1.2</td>
       <td>Integrates the CKEditor iFrame Dialog for embedding iframe content in CKEditor</td>
       <td><a href="https://www.drupal.org/project/ckeditor_iframe">https://www.drupal.org/project/ckeditor_iframe</a></td>
       <td><code>composer require 'drupal/ckeditor_iframe:^3.1'</code></td>
@@ -175,7 +175,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>coffee</td>
-      <td>2.0.1</td>
+      <td>2.0.2</td>
       <td>A keyboard navigation tool to quickly access Drupal admin pages without clicking through menus</td>
       <td><a href="https://www.drupal.org/project/coffee">https://www.drupal.org/project/coffee</a></td>
       <td><code>composer require 'drupal/coffee:^2.0'</code></td>
@@ -199,10 +199,10 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>content_access</td>
-      <td>2.1.0-rc1</td>
+      <td>2.1.0</td>
       <td>Manages permissions for content types by role and author with custom view, edit and delete permissions</td>
       <td><a href="https://www.drupal.org/project/content_access">https://www.drupal.org/project/content_access</a></td>
-      <td><code>composer require 'drupal/content_access:^2.1@RC'</code></td>
+      <td><code>composer require 'drupal/content_access:^2.1'</code></td>
       <td>^9.4 || ^10 || ^11</td>
     </tr>
     <tr>
@@ -215,19 +215,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>crop</td>
-      <td>8.x-2.5</td>
+      <td>8.x-2.7</td>
       <td>Provides basic API for image cropping that other modules can use</td>
       <td><a href="https://www.drupal.org/project/crop">https://www.drupal.org/project/crop</a></td>
-      <td><code>composer require 'drupal/crop:^2.5'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/crop:^2.7'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>ctools</td>
-      <td>4.1.0</td>
+      <td>4.1.2</td>
       <td>A developer toolkit that provides APIs and utilities to improve the developer experience</td>
       <td><a href="https://www.drupal.org/project/ctools">https://www.drupal.org/project/ctools</a></td>
       <td><code>composer require 'drupal/ctools:^4.1'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>devel</td>
@@ -239,47 +239,47 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>diff</td>
-      <td>8.x-1.9</td>
+      <td>2.1.1</td>
       <td>Provides a visual comparison between two content revisions with customizable display options</td>
       <td><a href="https://www.drupal.org/project/diff">https://www.drupal.org/project/diff</a></td>
-      <td><code>composer require 'drupal/diff:^1.9'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/diff:^2.1'</code></td>
+      <td>^10.5 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>domain</td>
-      <td>3.0.0-alpha14</td>
+      <td>3.0.4</td>
       <td>Allows managing multiple domains from a single Drupal installation for multi-site configurations</td>
       <td><a href="https://www.drupal.org/project/domain">https://www.drupal.org/project/domain</a></td>
-      <td><code>composer require 'drupal/domain:^3.0@alpha'</code></td>
+      <td><code>composer require 'drupal/domain:^3.0'</code></td>
       <td>^10.2 || ^11</td>
     </tr>
     <tr>
       <td>dropzonejs</td>
-      <td>8.x-2.11</td>
+      <td>8.x-2.12</td>
       <td>Drupal integration for DropzoneJS - an open source library providing drag'n'drop file uploads with image previews</td>
       <td><a href="https://www.drupal.org/project/dropzonejs">https://www.drupal.org/project/dropzonejs</a></td>
-      <td><code>composer require 'drupal/dropzonejs:^2.11'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/dropzonejs:^2.12'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>easy_breadcrumb</td>
-      <td>2.0.9</td>
+      <td>2.0.13</td>
       <td>Updates the core Breadcrumb block to include the current page title with configurable settings</td>
       <td><a href="https://www.drupal.org/project/easy_breadcrumb">https://www.drupal.org/project/easy_breadcrumb</a></td>
       <td><code>composer require 'drupal/easy_breadcrumb:^2.0'</code></td>
-      <td>^9.2 || ^10 || ^11</td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>eca</td>
-      <td>3.0.9</td>
+      <td>3.1.12</td>
       <td>ECA is the no-code solution that empowers you to orchestrate your Drupal site with a powerful rules engine</td>
       <td><a href="https://www.drupal.org/project/eca">https://www.drupal.org/project/eca</a></td>
-      <td><code>composer require 'drupal/eca:^3.0'</code></td>
-      <td>^11.2</td>
+      <td><code>composer require 'drupal/eca:^3.1'</code></td>
+      <td>^11.3 || ^12.0</td>
     </tr>
     <tr>
       <td>editor_advanced_link</td>
-      <td>2.3.3</td>
+      <td>2.3.4</td>
       <td>Enhances the CKEditor link dialog by allowing title, class, id, target, rel and other attributes</td>
       <td><a href="https://www.drupal.org/project/editor_advanced_link">https://www.drupal.org/project/editor_advanced_link</a></td>
       <td><code>composer require 'drupal/editor_advanced_link:^2.3'</code></td>
@@ -287,35 +287,35 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>entity_browser</td>
-      <td>8.x-2.15</td>
+      <td>8.x-2.18</td>
       <td>Provides a flexible and generic entity browsing and selecting tool using views and other browsers</td>
       <td><a href="https://www.drupal.org/project/entity_browser">https://www.drupal.org/project/entity_browser</a></td>
-      <td><code>composer require 'drupal/entity_browser:^2.15'</code></td>
-      <td>^10.2 || ^11</td>
+      <td><code>composer require 'drupal/entity_browser:^2.18'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>environment_indicator</td>
-      <td>4.1.0-beta1</td>
+      <td>4.0.25</td>
       <td>Adds a configurable color bar to indicate what server environment you're working in</td>
       <td><a href="https://www.drupal.org/project/environment_indicator">https://www.drupal.org/project/environment_indicator</a></td>
-      <td><code>composer require 'drupal/environment_indicator:^4.1@beta'</code></td>
-      <td>^10.3 || ^11</td>
+      <td><code>composer require 'drupal/environment_indicator:^4.0'</code></td>
+      <td>^9.3 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>eu_cookie_compliance</td>
-      <td>8.x-1.30-rc2</td>
+      <td>8.x-1.29</td>
       <td>Provides a GDPR cookie banner for gathering user consent when storing cookies</td>
       <td><a href="https://www.drupal.org/project/eu_cookie_compliance">https://www.drupal.org/project/eu_cookie_compliance</a></td>
-      <td><code>composer require 'drupal/eu_cookie_compliance:^1.30@RC'</code></td>
+      <td><code>composer require 'drupal/eu_cookie_compliance:^1.29'</code></td>
       <td>^8.9 || ^9 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>extlink</td>
-      <td>2.0.5</td>
+      <td>3.0.1</td>
       <td>Finds all external links on a web page and adds an external or mail icon to indicate off-site links</td>
       <td><a href="https://www.drupal.org/project/extlink">https://www.drupal.org/project/extlink</a></td>
-      <td><code>composer require 'drupal/extlink:^2.0'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/extlink:^3.0'</code></td>
+      <td>^11.3 || ^12</td>
     </tr>
     <tr>
       <td>fac</td>
@@ -327,7 +327,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>facets</td>
-      <td>3.0.2</td>
+      <td>3.0.7</td>
       <td>Allows users to add additional filters (facets) to search results to further refine results</td>
       <td><a href="https://www.drupal.org/project/facets">https://www.drupal.org/project/facets</a></td>
       <td><code>composer require 'drupal/facets:^3.0'</code></td>
@@ -343,18 +343,18 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>fast_404</td>
-      <td>8.x-3.6</td>
+      <td>8.x-3.7</td>
       <td>Provides fast 404 pages to improve performance and user experience for missing pages</td>
       <td><a href="https://www.drupal.org/project/fast_404">https://www.drupal.org/project/fast_404</a></td>
-      <td><code>composer require 'drupal/fast_404:^3.6'</code></td>
+      <td><code>composer require 'drupal/fast_404:^3.7'</code></td>
       <td>^10 || ^11</td>
     </tr>
     <tr>
       <td>field_formatter_class</td>
-      <td>8.x-1.8</td>
+      <td>8.x-1.9</td>
       <td>Provides a field formatter to add CSS classes to entity field display</td>
       <td><a href="https://www.drupal.org/project/field_formatter_class">https://www.drupal.org/project/field_formatter_class</a></td>
-      <td><code>composer require 'drupal/field_formatter_class:^1.8'</code></td>
+      <td><code>composer require 'drupal/field_formatter_class:^1.9'</code></td>
       <td>^10.2 || ^11.0</td>
     </tr>
     <tr>
@@ -367,7 +367,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>focal_point</td>
-      <td>2.1.2</td>
+      <td>2.1.3</td>
       <td>Allows you to specify the portion of an image that is most important for cropping</td>
       <td><a href="https://www.drupal.org/project/focal_point">https://www.drupal.org/project/focal_point</a></td>
       <td><code>composer require 'drupal/focal_point:^2.1'</code></td>
@@ -407,15 +407,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>geolocation</td>
-      <td>4.0.0-beta2</td>
+      <td>4.1.1</td>
       <td>Provides a field type to store geographical locations as latitude/longitude with display integration</td>
       <td><a href="https://www.drupal.org/project/geolocation">https://www.drupal.org/project/geolocation</a></td>
-      <td><code>composer require 'drupal/geolocation:^4.0@beta'</code></td>
+      <td><code>composer require 'drupal/geolocation:^4.1'</code></td>
       <td>^10 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>gin</td>
-      <td>5.0.15</td>
+      <td>5.0.18</td>
       <td>A completely redesigned UI layout with Darkmode and fresh look for Drupal Admin interface</td>
       <td><a href="https://www.drupal.org/project/gin">https://www.drupal.org/project/gin</a></td>
       <td><code>composer require 'drupal/gin:^5.0'</code></td>
@@ -423,7 +423,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>gin_toolbar</td>
-      <td>3.0.2</td>
+      <td>3.0.4</td>
       <td>Helper module to bring the Gin Toolbar into the Frontend of your site</td>
       <td><a href="https://www.drupal.org/project/gin_toolbar">https://www.drupal.org/project/gin_toolbar</a></td>
       <td><code>composer require 'drupal/gin_toolbar:^3.0'</code></td>
@@ -431,15 +431,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>google_tag</td>
-      <td>2.0.9</td>
+      <td>2.1.0</td>
       <td>Integrates Google Tag Manager with Drupal for tracking and analytics</td>
       <td><a href="https://www.drupal.org/project/google_tag">https://www.drupal.org/project/google_tag</a></td>
-      <td><code>composer require 'drupal/google_tag:^2.0'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/google_tag:^2.1'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>gridstack</td>
-      <td>3.0.3</td>
+      <td>3.0.4</td>
       <td>Provides integration with gridstack.js as a dynamic layout creator for two-dimensional layouts</td>
       <td><a href="https://www.drupal.org/project/gridstack">https://www.drupal.org/project/gridstack</a></td>
       <td><code>composer require 'drupal/gridstack:^3.0'</code></td>
@@ -455,19 +455,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>hreflang</td>
-      <td>8.x-1.16</td>
+      <td>2.0.0</td>
       <td>Automatically adds hreflang tags to pages for each enabled language</td>
       <td><a href="https://www.drupal.org/project/hreflang">https://www.drupal.org/project/hreflang</a></td>
-      <td><code>composer require 'drupal/hreflang:^1.16'</code></td>
-      <td>^8 || ^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/hreflang:^2.0'</code></td>
+      <td>^11.1 || ^12</td>
     </tr>
     <tr>
       <td>image_effects</td>
-      <td>5.0.0-rc1</td>
+      <td>5.0.1</td>
       <td>Adds various visual effects and filters to images for enhanced image manipulation</td>
       <td><a href="https://www.drupal.org/project/image_effects">https://www.drupal.org/project/image_effects</a></td>
-      <td><code>composer require 'drupal/image_effects:^5.0@RC'</code></td>
-      <td>^11.3</td>
+      <td><code>composer require 'drupal/image_effects:^5.0'</code></td>
+      <td>^11.3 | ^12</td>
     </tr>
     <tr>
       <td>image_styles_generator</td>
@@ -479,15 +479,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>image_url_formatter</td>
-      <td>2.0.0</td>
+      <td>2.1.0</td>
       <td>Adds a URL formatter for image fields to output image URL directly</td>
       <td><a href="https://www.drupal.org/project/image_url_formatter">https://www.drupal.org/project/image_url_formatter</a></td>
-      <td><code>composer require 'drupal/image_url_formatter:^2.0'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/image_url_formatter:^2.1'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>imce</td>
-      <td>3.1.4</td>
+      <td>3.1.6</td>
       <td>A file manager featuring personal directories and quotas for managing files</td>
       <td><a href="https://www.drupal.org/project/imce">https://www.drupal.org/project/imce</a></td>
       <td><code>composer require 'drupal/imce:^3.1'</code></td>
@@ -495,11 +495,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>inline_entity_form</td>
-      <td>3.0.0-rc21</td>
+      <td>3.1.0</td>
       <td>Provides a widget for creating and editing entities inline within parent forms</td>
       <td><a href="https://www.drupal.org/project/inline_entity_form">https://www.drupal.org/project/inline_entity_form</a></td>
-      <td><code>composer require 'drupal/inline_entity_form:^3.0@RC'</code></td>
-      <td>^8.8 || ^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/inline_entity_form:^3.1'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>jsonapi_boost</td>
@@ -511,19 +511,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>jsonapi_extras</td>
-      <td>8.x-3.28</td>
+      <td>8.x-3.30</td>
       <td>Customizes the JSON:API module with configuration options for your API</td>
       <td><a href="https://www.drupal.org/project/jsonapi_extras">https://www.drupal.org/project/jsonapi_extras</a></td>
-      <td><code>composer require 'drupal/jsonapi_extras:^3.28'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/jsonapi_extras:^3.30'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>jsonapi_include</td>
-      <td>2.0.0</td>
+      <td>2.0.1</td>
       <td>Makes it easy to parse entity references with JSON:API</td>
       <td><a href="https://www.drupal.org/project/jsonapi_include">https://www.drupal.org/project/jsonapi_include</a></td>
       <td><code>composer require 'drupal/jsonapi_include:^2.0'</code></td>
-      <td>^11.1</td>
+      <td>^11.1 || ^12</td>
     </tr>
     <tr>
       <td>jsonapi_node_preview_tab</td>
@@ -543,10 +543,10 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>jsonapi_views</td>
-      <td>8.x-1.1</td>
+      <td>8.x-1.2</td>
       <td>Creates JSON:API Resource for each Views display for external data consumption</td>
       <td><a href="https://www.drupal.org/project/jsonapi_views">https://www.drupal.org/project/jsonapi_views</a></td>
-      <td><code>composer require 'drupal/jsonapi_views:^1.1'</code></td>
+      <td><code>composer require 'drupal/jsonapi_views:^1.2'</code></td>
       <td>&gt;=8.8</td>
     </tr>
     <tr>
@@ -559,35 +559,35 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>layout_builder_styles</td>
-      <td>2.1.0</td>
+      <td>2.3.1</td>
       <td>Allows site builders to select from a list of styles to apply to layout builder blocks</td>
       <td><a href="https://www.drupal.org/project/layout_builder_styles">https://www.drupal.org/project/layout_builder_styles</a></td>
-      <td><code>composer require 'drupal/layout_builder_styles:^2.1'</code></td>
-      <td>^8.7.7 || ^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/layout_builder_styles:^2.3'</code></td>
+      <td>^8.7.7 || ^9 || ^10 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>layout_library</td>
-      <td>8.x-1.0-beta6</td>
+      <td>8.x-1.0-beta7</td>
       <td>Provides a layout library allowing content editors to pick from pre-defined layouts</td>
       <td><a href="https://www.drupal.org/project/layout_library">https://www.drupal.org/project/layout_library</a></td>
       <td><code>composer require 'drupal/layout_library:^1.0@beta'</code></td>
-      <td>^10.1 || ^11</td>
+      <td>^10.1 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>leaflet</td>
-      <td>10.3.11</td>
+      <td>10.4.15</td>
       <td>Drupal advanced integration with the Leaflet JS mapping library for interactive maps</td>
       <td><a href="https://www.drupal.org/project/leaflet">https://www.drupal.org/project/leaflet</a></td>
-      <td><code>composer require 'drupal/leaflet:^10.3'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/leaflet:^10.4'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>link_attributes</td>
-      <td>2.1.2</td>
+      <td>2.1.3</td>
       <td>Provides an additional widget for the link field allowing users to set attributes</td>
       <td><a href="https://www.drupal.org/project/link_attributes">https://www.drupal.org/project/link_attributes</a></td>
       <td><code>composer require 'drupal/link_attributes:^2.1'</code></td>
-      <td>^9 || ^10 || ^11</td>
+      <td>^9 || ^10 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>link_icons</td>
@@ -599,15 +599,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>linkit</td>
-      <td>7.0.12</td>
+      <td>7.1.0</td>
       <td>Provides autocomplete functionality for Drupal link interfaces supporting nodes, users, taxonomy, files</td>
       <td><a href="https://www.drupal.org/project/linkit">https://www.drupal.org/project/linkit</a></td>
-      <td><code>composer require 'drupal/linkit:^7.0'</code></td>
-      <td>^10.1 || ^11</td>
+      <td><code>composer require 'drupal/linkit:^7.1'</code></td>
+      <td>^10.2 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>media_bulk_upload</td>
-      <td>3.0.4</td>
+      <td>3.0.6</td>
       <td>Drupal module to bulk upload files and create media entities automatically using DropzoneJS</td>
       <td><a href="https://www.drupal.org/project/media_bulk_upload">https://www.drupal.org/project/media_bulk_upload</a></td>
       <td><code>composer require 'drupal/media_bulk_upload:^3.0'</code></td>
@@ -615,11 +615,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>media_directories</td>
-      <td>2.2.0-beta2</td>
+      <td>3.0.2</td>
       <td>Alternative way to browse and pick Media with a jsTree-based directory structure</td>
       <td><a href="https://www.drupal.org/project/media_directories">https://www.drupal.org/project/media_directories</a></td>
-      <td><code>composer require 'drupal/media_directories:^2.2@beta'</code></td>
-      <td>^10.2 || ^11</td>
+      <td><code>composer require 'drupal/media_directories:^3.0'</code></td>
+      <td>^10.2 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>media_entity_download</td>
@@ -631,11 +631,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>media_file_delete</td>
-      <td>1.3.1</td>
+      <td>1.3.2</td>
       <td>Gives content editors option to delete the associated file when deleting a media entity</td>
       <td><a href="https://www.drupal.org/project/media_file_delete">https://www.drupal.org/project/media_file_delete</a></td>
       <td><code>composer require 'drupal/media_file_delete:^1.3'</code></td>
-      <td>^8.8 || ~9.0 || ~10.0 || ^11</td>
+      <td>^8.8 || ~9.0 || ~10.0 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>menu_block</td>
@@ -647,11 +647,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>metatag</td>
-      <td>2.2.0</td>
+      <td>2.2.8</td>
       <td>Allows generating meta tags for site content including OpenGraph, Twitter Cards, and more</td>
       <td><a href="https://www.drupal.org/project/metatag">https://www.drupal.org/project/metatag</a></td>
       <td><code>composer require 'drupal/metatag:^2.2'</code></td>
-      <td>^10.3 || ^11</td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>mobile_detect</td>
@@ -663,18 +663,18 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>monitoring</td>
-      <td>8.x-1.20</td>
+      <td>8.x-1.24</td>
       <td>Vendor independent framework for deeply monitoring Drupal and all its projects</td>
       <td><a href="https://www.drupal.org/project/monitoring">https://www.drupal.org/project/monitoring</a></td>
-      <td><code>composer require 'drupal/monitoring:^1.20'</code></td>
-      <td>^10.2 || ^11</td>
+      <td><code>composer require 'drupal/monitoring:^1.24'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>oauth_login_oauth2</td>
-      <td>3.0.18</td>
+      <td>3.1.1</td>
       <td>Provides OAuth2 login functionality for Drupal</td>
       <td><a href="https://www.drupal.org/project/oauth_login_oauth2">https://www.drupal.org/project/oauth_login_oauth2</a></td>
-      <td><code>composer require 'drupal/oauth_login_oauth2:^3.0'</code></td>
+      <td><code>composer require 'drupal/oauth_login_oauth2:^3.1'</code></td>
       <td>^9.3 || ^10 || ^11</td>
     </tr>
     <tr>
@@ -687,31 +687,31 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>pathauto</td>
-      <td>8.x-1.14</td>
+      <td>8.x-1.16</td>
       <td>Automatically generates URL/path aliases for content without requiring manual specification</td>
       <td><a href="https://www.drupal.org/project/pathauto">https://www.drupal.org/project/pathauto</a></td>
-      <td><code>composer require 'drupal/pathauto:^1.14'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/pathauto:^1.16'</code></td>
+      <td>^10.2 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>photoswipe</td>
-      <td>5.0.6</td>
+      <td>5.0.16</td>
       <td>Displays picture galleries using PhotoSwipe JavaScript lightbox library with mobile browsing features</td>
       <td><a href="https://www.drupal.org/project/photoswipe">https://www.drupal.org/project/photoswipe</a></td>
       <td><code>composer require 'drupal/photoswipe:^5.0'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
+      <td>^10.3 || ^11</td>
     </tr>
     <tr>
       <td>project_browser</td>
-      <td>2.1.3</td>
+      <td>2.1.6</td>
       <td>Allows site builders to easily find and install modules from within Drupal admin</td>
       <td><a href="https://www.drupal.org/project/project_browser">https://www.drupal.org/project/project_browser</a></td>
       <td><code>composer require 'drupal/project_browser:^2.1'</code></td>
-      <td>^11.2</td>
+      <td>^11.2 || ^12</td>
     </tr>
     <tr>
       <td>pwa</td>
-      <td>2.1.0-beta7</td>
+      <td>2.1.0-beta8</td>
       <td>Progressive Web Apps providing native-like experience with offline capability and homescreen installation</td>
       <td><a href="https://www.drupal.org/project/pwa">https://www.drupal.org/project/pwa</a></td>
       <td><code>composer require 'drupal/pwa:^2.1@beta'</code></td>
@@ -727,19 +727,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>rabbit_hole</td>
-      <td>2.0.0-beta1</td>
+      <td>8.x-1.3</td>
       <td>Controls display of content on its own page by blocking access to content</td>
       <td><a href="https://www.drupal.org/project/rabbit_hole">https://www.drupal.org/project/rabbit_hole</a></td>
-      <td><code>composer require 'drupal/rabbit_hole:^2.0@beta'</code></td>
+      <td><code>composer require 'drupal/rabbit_hole:^1.3'</code></td>
       <td>^9.5 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>radix</td>
-      <td>8.x-4.15</td>
+      <td>6.0.11</td>
       <td>Component-based theme for Drupal with Bootstrap 5, Sass, ES6, BrowserSync built-in</td>
       <td><a href="https://www.drupal.org/project/radix">https://www.drupal.org/project/radix</a></td>
-      <td><code>composer require 'drupal/radix:^4.15'</code></td>
-      <td>^8.7.7 || ^9.0 || ^10.0 || ^11</td>
+      <td><code>composer require 'drupal/radix:^6.0'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>radix_layouts</td>
@@ -751,19 +751,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>recaptcha</td>
-      <td>8.x-3.4</td>
+      <td>8.x-3.6</td>
       <td>Uses the reCAPTCHA web service to improve the CAPTCHA system</td>
       <td><a href="https://www.drupal.org/project/recaptcha">https://www.drupal.org/project/recaptcha</a></td>
-      <td><code>composer require 'drupal/recaptcha:^3.4'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/recaptcha:^3.6'</code></td>
+      <td>^10 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>redirect</td>
-      <td>8.x-1.12</td>
+      <td>8.x-1.14</td>
       <td>Creates manual redirects and maintains canonical URLs for all content</td>
       <td><a href="https://www.drupal.org/project/redirect">https://www.drupal.org/project/redirect</a></td>
-      <td><code>composer require 'drupal/redirect:^1.12'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/redirect:^1.14'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>redirect_after_login</td>
@@ -775,10 +775,10 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>redis</td>
-      <td>2.0.0-alpha1</td>
+      <td>8.x-1.11</td>
       <td>Integration of Drupal with Redis key-value store providing cache, lock, flood and queue backends</td>
       <td><a href="https://www.drupal.org/project/redis">https://www.drupal.org/project/redis</a></td>
-      <td><code>composer require 'drupal/redis:^2.0@alpha'</code></td>
+      <td><code>composer require 'drupal/redis:^1.11'</code></td>
       <td>^9.3 || ^10 || ^11</td>
     </tr>
     <tr>
@@ -799,31 +799,31 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>sam</td>
-      <td>1.3.2</td>
+      <td>2.0.0</td>
       <td>Lullabot-sponsored module for advanced site administration</td>
       <td><a href="https://www.drupal.org/project/sam">https://www.drupal.org/project/sam</a></td>
-      <td><code>composer require 'drupal/sam:^1.3'</code></td>
-      <td>^9.2 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/sam:^2.0'</code></td>
+      <td>^11.2 || ^12</td>
     </tr>
     <tr>
       <td>scheduler</td>
-      <td>8.x-1.6</td>
+      <td>2.3.1</td>
       <td>Gives editors ability to schedule content, media, and products for publishing at specified dates</td>
       <td><a href="https://www.drupal.org/project/scheduler">https://www.drupal.org/project/scheduler</a></td>
-      <td><code>composer require 'drupal/scheduler:^1.6'</code></td>
-      <td>^8 || ^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/scheduler:^2.3'</code></td>
+      <td>^9 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>schema_metatag</td>
-      <td>3.0.3</td>
+      <td>3.1.0</td>
       <td>Extends Metatag module to display structured data as JSON LD</td>
       <td><a href="https://www.drupal.org/project/schema_metatag">https://www.drupal.org/project/schema_metatag</a></td>
-      <td><code>composer require 'drupal/schema_metatag:^3.0'</code></td>
+      <td><code>composer require 'drupal/schema_metatag:^3.1'</code></td>
       <td>^9 || ^10 || ^11</td>
     </tr>
     <tr>
       <td>search404</td>
-      <td>2.2.0-rc3</td>
+      <td>2.2.0-rc5</td>
       <td>Handles 404 pages with search functionality</td>
       <td><a href="https://www.drupal.org/project/search404">https://www.drupal.org/project/search404</a></td>
       <td><code>composer require 'drupal/search404:^2.2@RC'</code></td>
@@ -839,7 +839,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>security_review</td>
-      <td>3.1.2</td>
+      <td>3.1.3</td>
       <td>Automates testing for easy-to-make mistakes that render your site insecure</td>
       <td><a href="https://www.drupal.org/project/security_review">https://www.drupal.org/project/security_review</a></td>
       <td><code>composer require 'drupal/security_review:^3.1'</code></td>
@@ -863,11 +863,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>simple_gmap</td>
-      <td>4.0.0</td>
+      <td>4.0.1</td>
       <td>Simplest way to get a Google Map displayed with your content</td>
       <td><a href="https://www.drupal.org/project/simple_gmap">https://www.drupal.org/project/simple_gmap</a></td>
       <td><code>composer require 'drupal/simple_gmap:^4.0'</code></td>
-      <td>^10.3 || ^11</td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>simple_sitemap</td>
@@ -879,7 +879,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>site_audit</td>
-      <td>4.1.1</td>
+      <td>4.1.3</td>
       <td>Drupal static site analysis platform generating reports with actionable recommendations</td>
       <td><a href="https://www.drupal.org/project/site_audit">https://www.drupal.org/project/site_audit</a></td>
       <td><code>composer require 'drupal/site_audit:^4.1'</code></td>
@@ -887,39 +887,39 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>sitemap</td>
-      <td>8.x-2.5</td>
+      <td>8.x-2.6</td>
       <td>Provides a way for visitors to navigate your website using an overview of notable pages</td>
       <td><a href="https://www.drupal.org/project/sitemap">https://www.drupal.org/project/sitemap</a></td>
-      <td><code>composer require 'drupal/sitemap:^2.5'</code></td>
+      <td><code>composer require 'drupal/sitemap:^2.6'</code></td>
       <td>^10.2 || ^11</td>
     </tr>
     <tr>
       <td>sitewide_alert</td>
-      <td>3.1.0-beta2</td>
+      <td>3.1.2</td>
       <td>Adds ability to show alerts at the top of your site</td>
       <td><a href="https://www.drupal.org/project/sitewide_alert">https://www.drupal.org/project/sitewide_alert</a></td>
-      <td><code>composer require 'drupal/sitewide_alert:^3.1@beta'</code></td>
+      <td><code>composer require 'drupal/sitewide_alert:^3.1'</code></td>
       <td>^10.3 || ^11</td>
     </tr>
     <tr>
       <td>smart_date</td>
-      <td>4.2.4</td>
+      <td>4.3.1</td>
       <td>Provides a more user-friendly date field with duration concept and easy admin UI</td>
       <td><a href="https://www.drupal.org/project/smart_date">https://www.drupal.org/project/smart_date</a></td>
-      <td><code>composer require 'drupal/smart_date:^4.2'</code></td>
-      <td>^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/smart_date:^4.3'</code></td>
+      <td>^10 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>smart_trim</td>
-      <td>2.2.0</td>
+      <td>2.3.2</td>
       <td>Enables smart trimmed option controlling trim length, measurement, suffix and more link</td>
       <td><a href="https://www.drupal.org/project/smart_trim">https://www.drupal.org/project/smart_trim</a></td>
-      <td><code>composer require 'drupal/smart_trim:^2.2'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/smart_trim:^2.3'</code></td>
+      <td>^10.1 || ^11</td>
     </tr>
     <tr>
       <td>social_login</td>
-      <td>3.2.0-alpha1</td>
+      <td>3.2.0-alpha2</td>
       <td>Allows users to register and login with existing social network accounts</td>
       <td><a href="https://www.drupal.org/project/social_login">https://www.drupal.org/project/social_login</a></td>
       <td><code>composer require 'drupal/social_login:^3.2@alpha'</code></td>
@@ -927,19 +927,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>social_media_links</td>
-      <td>8.x-2.10</td>
+      <td>8.x-2.12</td>
       <td>Provides a configurable block displaying links to social media profiles</td>
       <td><a href="https://www.drupal.org/project/social_media_links">https://www.drupal.org/project/social_media_links</a></td>
-      <td><code>composer require 'drupal/social_media_links:^2.10'</code></td>
-      <td>^9.5 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/social_media_links:^2.12'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>styleguide</td>
-      <td>2.2.0</td>
+      <td>2.3.0</td>
       <td>Provides a visual testing page for Drupal themes to compare display of common elements</td>
       <td><a href="https://www.drupal.org/project/styleguide">https://www.drupal.org/project/styleguide</a></td>
-      <td><code>composer require 'drupal/styleguide:^2.2'</code></td>
-      <td>^10.3 || ^11</td>
+      <td><code>composer require 'drupal/styleguide:^2.3'</code></td>
+      <td>^11.4 || ^12</td>
     </tr>
     <tr>
       <td>taxonomy_formatter</td>
@@ -959,7 +959,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>tinypng</td>
-      <td>2.0.0</td>
+      <td>2.0.2</td>
       <td>Provides TinyPNG integration for lossy PNG compression</td>
       <td><a href="https://www.drupal.org/project/tinypng">https://www.drupal.org/project/tinypng</a></td>
       <td><code>composer require 'drupal/tinypng:^2.0'</code></td>
@@ -967,27 +967,27 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>token</td>
-      <td>8.x-1.16</td>
+      <td>8.x-1.18</td>
       <td>Provides placeholder variables (tokens) and interface for browsing available tokens</td>
       <td><a href="https://www.drupal.org/project/token">https://www.drupal.org/project/token</a></td>
-      <td><code>composer require 'drupal/token:^1.16'</code></td>
-      <td>^9.2 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/token:^1.18'</code></td>
+      <td>^10.3 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>token_filter</td>
-      <td>2.2.1</td>
+      <td>2.3.0</td>
       <td>Lets you use special placeholders (tokens) as filters in text fields</td>
       <td><a href="https://www.drupal.org/project/token_filter">https://www.drupal.org/project/token_filter</a></td>
-      <td><code>composer require 'drupal/token_filter:^2.2'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/token_filter:^2.3'</code></td>
+      <td>^11.3 || ^12</td>
     </tr>
     <tr>
       <td>twitter_block</td>
-      <td>4.0.0</td>
+      <td>4.0.1</td>
       <td>Lightweight module to create blocks which display embedded Twitter timelines</td>
       <td><a href="https://www.drupal.org/project/twitter_block">https://www.drupal.org/project/twitter_block</a></td>
       <td><code>composer require 'drupal/twitter_block:^4.0'</code></td>
-      <td>^10.1 || ^11</td>
+      <td>^10.1 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>type_tray</td>
@@ -999,15 +999,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>uli_custom_workflow</td>
-      <td>2.0.0</td>
+      <td>3.0.0</td>
       <td>Custom workflow for unique login-links (ULI) in Drupal</td>
       <td><a href="https://www.drupal.org/project/uli_custom_workflow">https://www.drupal.org/project/uli_custom_workflow</a></td>
-      <td><code>composer require 'drupal/uli_custom_workflow:^2.0'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/uli_custom_workflow:^3.0'</code></td>
+      <td>^11 || ^12</td>
     </tr>
     <tr>
       <td>ultimate_cron</td>
-      <td>8.x-2.0-beta1</td>
+      <td>8.x-2.0-beta2</td>
       <td>Ultimate Cron handling for Drupal running jobs individually in parallel</td>
       <td><a href="https://www.drupal.org/project/ultimate_cron">https://www.drupal.org/project/ultimate_cron</a></td>
       <td><code>composer require 'drupal/ultimate_cron:^2.0@beta'</code></td>
@@ -1015,19 +1015,19 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>upgrade_status</td>
-      <td>4.3.8</td>
+      <td>5.1.0</td>
       <td>Reviews Drupal major upgrade readiness of the environment and components</td>
       <td><a href="https://www.drupal.org/project/upgrade_status">https://www.drupal.org/project/upgrade_status</a></td>
-      <td><code>composer require 'drupal/upgrade_status:^4.3'</code></td>
-      <td>^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/upgrade_status:^5.1'</code></td>
+      <td>^10.4 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>url_embed</td>
-      <td>3.0.0</td>
+      <td>3.0.3</td>
       <td>Allows URLs to be embedded within text areas using WYSIWYG editor</td>
       <td><a href="https://www.drupal.org/project/url_embed">https://www.drupal.org/project/url_embed</a></td>
       <td><code>composer require 'drupal/url_embed:^3.0'</code></td>
-      <td>^10.1 || ^11</td>
+      <td>^10.1 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>video_embed_facebook</td>
@@ -1039,7 +1039,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>video_embed_field</td>
-      <td>3.1.0</td>
+      <td>3.1.1</td>
       <td>Creates a simple field type to embed videos from YouTube and Vimeo with thumbnails</td>
       <td><a href="https://www.drupal.org/project/video_embed_field">https://www.drupal.org/project/video_embed_field</a></td>
       <td><code>composer require 'drupal/video_embed_field:^3.1'</code></td>
@@ -1047,15 +1047,15 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>views_bootstrap</td>
-      <td>5.3.3</td>
+      <td>5.5.7</td>
       <td>Creates Bootstrap components within Views configuration settings</td>
       <td><a href="https://www.drupal.org/project/views_bootstrap">https://www.drupal.org/project/views_bootstrap</a></td>
-      <td><code>composer require 'drupal/views_bootstrap:^5.3'</code></td>
-      <td>^9 || ^10 || ^11</td>
+      <td><code>composer require 'drupal/views_bootstrap:^5.5'</code></td>
+      <td>^10.1 || ^11 || ^12</td>
     </tr>
     <tr>
       <td>views_bulk_edit</td>
-      <td>3.0.0</td>
+      <td>3.0.1</td>
       <td>Allows bulk updating of entity values via views bulk actions</td>
       <td><a href="https://www.drupal.org/project/views_bulk_edit">https://www.drupal.org/project/views_bulk_edit</a></td>
       <td><code>composer require 'drupal/views_bulk_edit:^3.0'</code></td>
@@ -1063,10 +1063,10 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>views_field_view</td>
-      <td>8.x-1.0-beta6</td>
+      <td>8.x-1.0</td>
       <td>Embeds a list inside each row of another view</td>
       <td><a href="https://www.drupal.org/project/views_field_view">https://www.drupal.org/project/views_field_view</a></td>
-      <td><code>composer require 'drupal/views_field_view:^1.0@beta'</code></td>
+      <td><code>composer require 'drupal/views_field_view:^1.0'</code></td>
       <td>^9 || ^10 || ^11</td>
     </tr>
     <tr>
@@ -1079,7 +1079,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>views_infinite_scroll</td>
-      <td>2.0.3</td>
+      <td>2.0.4</td>
       <td>Loads and displays pages of any view inline using AJAX</td>
       <td><a href="https://www.drupal.org/project/views_infinite_scroll">https://www.drupal.org/project/views_infinite_scroll</a></td>
       <td><code>composer require 'drupal/views_infinite_scroll:^2.0'</code></td>
@@ -1087,7 +1087,7 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>views_json_source</td>
-      <td>2.0.2</td>
+      <td>2.0.3</td>
       <td>Extension of views module to work with external JSON data through views</td>
       <td><a href="https://www.drupal.org/project/views_json_source">https://www.drupal.org/project/views_json_source</a></td>
       <td><code>composer require 'drupal/views_json_source:^2.0'</code></td>
@@ -1095,18 +1095,18 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>views_timelinejs</td>
-      <td>4.2.2</td>
+      <td>4.3.0</td>
       <td>Renders result rows as TimelineJS slides and eras</td>
       <td><a href="https://www.drupal.org/project/views_timelinejs">https://www.drupal.org/project/views_timelinejs</a></td>
-      <td><code>composer require 'drupal/views_timelinejs:^4.2'</code></td>
-      <td>^10 || ^11</td>
+      <td><code>composer require 'drupal/views_timelinejs:^4.3'</code></td>
+      <td>^11.2 || ^12</td>
     </tr>
     <tr>
       <td>webform</td>
-      <td>6.3.0-beta6</td>
+      <td>6.3.2</td>
       <td>Build forms to collect data from site visitors with conditional logic and email notifications</td>
       <td><a href="https://www.drupal.org/project/webform">https://www.drupal.org/project/webform</a></td>
-      <td><code>composer require 'drupal/webform:^6.3@beta'</code></td>
+      <td><code>composer require 'drupal/webform:^6.3'</code></td>
       <td>^10.3 || ^11.0</td>
     </tr>
     <tr>
@@ -1119,11 +1119,11 @@ My favourite Drupal modules
     </tr>
     <tr>
       <td>weight</td>
-      <td>8.x-3.6</td>
+      <td>8.x-3.7</td>
       <td>Provides a weight field that can be added to any fieldable entity for customized sorting</td>
       <td><a href="https://www.drupal.org/project/weight">https://www.drupal.org/project/weight</a></td>
-      <td><code>composer require 'drupal/weight:^3.6'</code></td>
-      <td>^9.5 || ^10.2 || ^11.0</td>
+      <td><code>composer require 'drupal/weight:^3.7'</code></td>
+      <td>^10.5 || ^11.0 || ^12</td>
     </tr>
     <tr>
       <td>yoast_seo</td>
@@ -1136,20 +1136,25 @@ My favourite Drupal modules
   </tbody>
 </table>
 
-Note: No Drupal 11-compatible release found for advagg, announcement_modal, bootstrap_basic_image_gallery, bootstrap_library, content_browser, jsonapi_boost, radix_layouts, social_login.
+Note: No Drupal 11-compatible release found for advagg, announcement_modal, bootstrap_basic_image_gallery, bootstrap_library, content_browser, geo_location, jsonapi_boost, radix_layouts, social_login.
+
+Note: No Drupal 12-compatible release found for addtoany, advagg, alogin, announcement_modal, antibot, auto_entitylabel, automatic_updates, bg_image_formatter, block_styles, bootstrap_basic_image_gallery, bootstrap_library, bricks, calendar_link, ckeditor_iframe, coffee, components, contact_block, content_access, content_browser, editor_advanced_link, environment_indicator, eu_cookie_compliance, fac, facets, fakeobjects, fast_404, field_formatter_class, flexslider, focal_point, fontawesome, fontawesome_iconpicker, fontawesome_menu_icons, geo_location, gin, gin_toolbar, honeypot, image_styles_generator, jsonapi_boost, jsonapi_node_preview_tab, jsonapi_schema, juicebox, link_icons, media_bulk_upload, media_entity_download, menu_block, mobile_detect, oauth_login_oauth2, openai, pwa, quick_node_clone, rabbit_hole, radix_layouts, redirect_after_login, restrict_ip, robotstxt, scheduler, schema_metatag, search404, seckit, security_review, semanticviews, seo_checklist, simple_sitemap, site_audit, sitemap, smart_trim, social_login, taxonomy_formatter, terms_of_use, type_tray, ultimate_cron, video_embed_facebook, video_embed_field, views_bulk_edit, views_field_view, views_ical, views_infinite_scroll, views_json_source, webform, webp, yoast_seo.
+
+Note: Drupal 12 support is only in a release not listed above for address (2.1.0-beta1), backup_migrate (5.2.0-beta2), domain (4.0.0-beta1), imce (4.0.0-rc1), photoswipe (5.1.0-beta1), redis (2.0.0-beta1), sitewide_alert (3.2.0-beta1), tinypng (3.0.0-rc1).
 
 ---
 
 ## Module data maintenance
 
-Use `scripts/update_readme.py` when refreshing module release metadata from Drupal.org. The table records the release selected for this collection, its Drupal.org Composer install snippet, and the release's `Works with Drupal` constraint. The updater now prefers the newest Drupal 11-compatible release when one is available, then falls back to the newest modern Drupal 9/10/11 release. If a release-history fetch fails, it keeps the existing README row and reports the project name for manual follow-up.
+Use `scripts/update_readme.py` when refreshing module release metadata from Drupal.org. The table records the release selected for this collection, its Drupal.org Composer install snippet, and the release's `Works with Drupal` constraint. Among releases that support Drupal 11 or 12, the updater prefers a supported branch, then a stable release over a pre-release, then Drupal 12 support, then the highest version. Modules with neither fall back to older Drupal releases. If a release-history fetch fails, it keeps the existing README row and reports the project name for manual follow-up.
 
 After each refresh:
 
 - Spot-check changed rows against the linked Drupal.org project page.
 - Keep Composer constraints at Drupal.org snippet granularity (major/minor only, with `@alpha`, `@beta`, or `@RC` for prereleases).
-- Review the Drupal 11 note below the table; modules listed there currently have no Drupal 11-compatible release in the selected release data.
-- Treat open-ended constraints such as `>=8.8` or `>=9.4` as Drupal 11-compatible unless Drupal.org also publishes an upper bound that excludes 11.
+- Review the Drupal 11 and Drupal 12 notes below the table. They list modules without a compatible release, and modules whose Drupal 12 support is only in a release the table does not show. Development (`-dev`) releases are ignored.
+- Treat open-ended constraints such as `>=8.8` or `>=9.4` as Drupal 11 and 12 compatible unless Drupal.org also publishes an upper bound that excludes them.
+- Descriptions are not updated by the script; compare them with the project page by hand.
 
 ## Drupal Installation and Development Guide
 
@@ -1162,11 +1167,11 @@ Drupal Core can be easily installed using Composer, which manages all dependenci
 #### Create a New Drupal Project
 
 ```bash
-# Install the latest stable Drupal 11
+# Install the latest stable Drupal 12 (requires PHP 8.5)
 composer create-project drupal/recommended-project my-drupal-site
 
-# Or install Drupal 10 (if you need compatibility with older modules)
-composer create-project drupal/recommended-project:^10 my-drupal-site-10
+# Or install Drupal 11 (if you need modules that do not support Drupal 12 yet)
+composer create-project drupal/recommended-project:^11 my-drupal-site-11
 
 # Navigate to the project directory
 cd my-drupal-site
@@ -1185,9 +1190,10 @@ cd my-drupal-site
 composer init
 
 # Add Drupal core dependencies
-composer require drupal/core:~11.0 --no-interaction
+composer require drupal/core:^12 --no-interaction
 
 # Install Drupal using the web installer or Drush
+# (Drush 15 has no site-install command; for Drupal 12 see the DDEV steps below)
 ./vendor/bin/drush site-install minimal --db-url=sqlite://sites/default/files/.sqlite --site-name=MySite
 ```
 
@@ -1245,19 +1251,20 @@ drush cr
 drush status
 ```
 
-#### Upgrade to Major Version (e.g., Drupal 10 to 11)
+#### Upgrade to Major Version (e.g., Drupal 11 to 12)
 
 ```bash
 # IMPORTANT: Always check module compatibility before upgrading!
-# Visit https://www.drupal.org/project/drupal/releases/11.0.0
-# Verify all contrib modules have Drupal 11 versions
+# Visit https://www.drupal.org/project/drupal/releases/12.0.0
+# Verify all contrib modules have Drupal 12 versions
 
 # Backup everything!
 drush sql-dump > backup-$(date +%Y%m%d).sql
 tar -czf files-backup-$(date +%Y%m%d).tar.gz web/sites/default/files
 
-# Update composer.json for Drupal 11
-composer require drupal/core:~11.0 --no-update
+# Drupal 12 requires PHP 8.5
+# Update composer.json for Drupal 12
+composer require drupal/core:^12 --no-update
 
 # Update all dependencies
 composer update
@@ -1335,7 +1342,7 @@ version: '3.8'
 
 services:
   drupal:
-    image: drupal:11-apache
+    image: drupal:12-apache
     ports:
       - "8080:80"
     volumes:
@@ -1421,7 +1428,7 @@ EOF
 
 # Create Dockerfile.php
 cat > Dockerfile.php << 'EOF'
-FROM drupal:11-php8.3-apache
+FROM drupal:12-php8.5-apache
 
 # Install PHP extensions
 RUN apt-get update && apt-get install -y \
@@ -1521,11 +1528,16 @@ ddev --version
 mkdir my-drupal-project
 cd my-drupal-project
 
-# Initialize DDEV with Drupal 11
-ddev config --project-type=drupal11 --docroot=web --create-docroot
+# Initialize DDEV with Drupal 12
+ddev config --project-type=drupal12 --docroot=web
 
 # Start DDEV environment
 ddev start
+
+# Install Drupal and a Drush version that can install Drupal 12
+ddev composer create-project drupal/recommended-project
+ddev composer config minimum-stability dev
+ddev composer require "drush/drush:^14@dev"
 
 # Install Drupal using Drush
 ddev drush site-install standard \
@@ -1602,9 +1614,9 @@ Create a `.ddev/config.yaml` file for custom Drupal configuration:
 
 ```yaml
 name: my-drupal-project
-type: drupal11
+type: drupal12
 docroot: web
-php_version: "8.3"
+php_version: "8.5"
 webserver_type: nginx-fpm
 database:
   type: mysql
@@ -1806,7 +1818,7 @@ name: My Custom Module
 type: module
 description: Custom module for specific functionality
 package: Custom
-core_version_requirement: ^10 || ^11
+core_version_requirement: ^11 || ^12
 dependencies:
   - drupal:block
 EOF
