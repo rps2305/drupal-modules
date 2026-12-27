@@ -398,14 +398,6 @@ My favourite Drupal modules
       <td>^10 || ^11</td>
     </tr>
     <tr>
-      <td>geo_location</td>
-      <td>8.x-3.12</td>
-      <td>Provides a field type to store and display geographical locations</td>
-      <td><a href="https://www.drupal.org/project/geo_location">https://www.drupal.org/project/geo_location</a></td>
-      <td><code>composer require 'drupal/geo_location:^3.12'</code></td>
-      <td>^9.3 || ^10 || ^11</td>
-    </tr>
-    <tr>
       <td>geolocation</td>
       <td>4.1.1</td>
       <td>Provides a field type to store geographical locations as latitude/longitude with display integration</td>
@@ -1136,9 +1128,9 @@ My favourite Drupal modules
   </tbody>
 </table>
 
-Note: No Drupal 11-compatible release found for advagg, announcement_modal, bootstrap_basic_image_gallery, bootstrap_library, content_browser, geo_location, jsonapi_boost, radix_layouts, social_login.
+Note: No Drupal 11-compatible release found for advagg, announcement_modal, bootstrap_basic_image_gallery, bootstrap_library, content_browser, jsonapi_boost, radix_layouts, social_login.
 
-Note: No Drupal 12-compatible release found for addtoany, advagg, alogin, announcement_modal, antibot, auto_entitylabel, automatic_updates, bg_image_formatter, block_styles, bootstrap_basic_image_gallery, bootstrap_library, bricks, calendar_link, ckeditor_iframe, coffee, components, contact_block, content_access, content_browser, editor_advanced_link, environment_indicator, eu_cookie_compliance, fac, facets, fakeobjects, fast_404, field_formatter_class, flexslider, focal_point, fontawesome, fontawesome_iconpicker, fontawesome_menu_icons, geo_location, gin, gin_toolbar, honeypot, image_styles_generator, jsonapi_boost, jsonapi_node_preview_tab, jsonapi_schema, juicebox, link_icons, media_bulk_upload, media_entity_download, menu_block, mobile_detect, oauth_login_oauth2, openai, pwa, quick_node_clone, rabbit_hole, radix_layouts, redirect_after_login, restrict_ip, robotstxt, scheduler, schema_metatag, search404, seckit, security_review, semanticviews, seo_checklist, simple_sitemap, site_audit, sitemap, smart_trim, social_login, taxonomy_formatter, terms_of_use, type_tray, ultimate_cron, video_embed_facebook, video_embed_field, views_bulk_edit, views_field_view, views_ical, views_infinite_scroll, views_json_source, webform, webp, yoast_seo.
+Note: No Drupal 12-compatible release found for addtoany, advagg, alogin, announcement_modal, antibot, auto_entitylabel, automatic_updates, bg_image_formatter, block_styles, bootstrap_basic_image_gallery, bootstrap_library, bricks, calendar_link, ckeditor_iframe, coffee, components, contact_block, content_access, content_browser, editor_advanced_link, environment_indicator, eu_cookie_compliance, fac, facets, fakeobjects, fast_404, field_formatter_class, flexslider, focal_point, fontawesome, fontawesome_iconpicker, fontawesome_menu_icons, gin, gin_toolbar, honeypot, image_styles_generator, jsonapi_boost, jsonapi_node_preview_tab, jsonapi_schema, juicebox, link_icons, media_bulk_upload, media_entity_download, menu_block, mobile_detect, oauth_login_oauth2, openai, pwa, quick_node_clone, rabbit_hole, radix_layouts, redirect_after_login, restrict_ip, robotstxt, scheduler, schema_metatag, search404, seckit, security_review, semanticviews, seo_checklist, simple_sitemap, site_audit, sitemap, smart_trim, social_login, taxonomy_formatter, terms_of_use, type_tray, ultimate_cron, video_embed_facebook, video_embed_field, views_bulk_edit, views_field_view, views_ical, views_infinite_scroll, views_json_source, webform, webp, yoast_seo.
 
 Note: Drupal 12 support is only in a release not listed above for address (2.1.0-beta1), backup_migrate (5.2.0-beta2), domain (4.0.0-beta1), imce (4.0.0-rc1), photoswipe (5.1.0-beta1), redis (2.0.0-beta1), sitewide_alert (3.2.0-beta1), tinypng (3.0.0-rc1).
 
